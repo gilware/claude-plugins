@@ -47,3 +47,10 @@ Documentation: https://gilware.com/bumpwise/cli/
 The plugin files are under the MIT license. The Bumpwise command line that the plugin downloads is free for any use
 under its own terms: https://gilware.com/legal/cli-license/. Bumpwise runs on your computer and sends nothing to
 Gilware.
+
+## In your IDE
+
+Bumpwise is also a plugin for IntelliJ IDEA and Android Studio. It flags a change that breaks your last release while
+you type, before it's committed, and Alt+Enter on a dependency version shows what the upgrade breaks. It's free for
+Java libraries on Maven Central. Bumpwise Team adds Kotlin, private repositories and the full list of places an upgrade
+breaks, with a 30-day free trial: https://gilware.com/bumpwise/ide/?from=readme-plugin
