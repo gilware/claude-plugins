@@ -9,6 +9,11 @@ The `bumpwise` MCP server provides two tools, `check_api_compatibility` and `che
 change to a public API or before a release, and `dependency-upgrade` before a version change or when you review a
 Dependabot or Renovate pull request.
 
+[![Video: Claude Code checks a Guava upgrade with Bumpwise before it changes the version](https://gilware.com/assets/video/agent-upgrade.jpg)](https://youtu.be/RAP6LU-ucN8)
+
+A real session (1 minute): Claude Code checks a Guava upgrade with Bumpwise before it changes the version, then fixes
+the one line the new version breaks.
+
 ## Install
 
 You need Java 17 or later.
