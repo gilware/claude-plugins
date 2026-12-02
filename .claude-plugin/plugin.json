@@ -8,6 +8,19 @@
     "email": "hello@gilware.com"
   },
   "homepage": "https://gilware.com/bumpwise/cli/",
+  "documentationUrl": "https://gilware.com/bumpwise/cli/",
+  "supportUrl": "https://github.com/gilware/claude-plugins/issues",
+  "privacyPolicyUrl": "https://gilware.com/legal/privacy/",
+  "termsOfServiceUrl": "https://gilware.com/legal/cli-license/",
   "license": "MIT",
-  "keywords": ["java", "kotlin", "api-compatibility", "semver", "breaking-changes", "maven", "gradle", "mcp"]
+  "keywords": [
+    "java",
+    "kotlin",
+    "api-compatibility",
+    "semver",
+    "breaking-changes",
+    "maven",
+    "gradle",
+    "mcp"
+  ]
 }
