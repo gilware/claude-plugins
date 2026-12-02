@@ -11,9 +11,16 @@
     {
       "name": "bumpwise",
       "source": "./",
-      "description": "Checks whether a change to a Java or Kotlin library breaks the API of its last published release, and what a dependency upgrade breaks in your code. Free.",
+      "description": "Before you upgrade a Java, Kotlin or Android dependency, shows what the new version breaks in your code, including a higher minSdk or compileSdk. Also checks a library's changes against its last published release. Free.",
       "homepage": "https://gilware.com/bumpwise/cli/",
-      "keywords": ["java", "kotlin", "api-compatibility", "semver", "breaking-changes", "mcp"]
+      "keywords": [
+        "java",
+        "kotlin",
+        "api-compatibility",
+        "semver",
+        "breaking-changes",
+        "mcp"
+      ]
     }
   ]
 }
