@@ -12,8 +12,12 @@ project has.
 
 ## Running Bumpwise
 
-Run it in the terminal from the project's folder. Use `bumpwise` when the command is installed (`bumpwise version`
-answers). Otherwise run it through npm, pinned to a version:
+When the `bumpwise` MCP server's `check_dependency_upgrade` tool is available, use it: pass `dependency`
+(`GROUP:ARTIFACT`), `to` (the new version; leave it out for the latest release) and, in a multi-module build,
+`project` for the module.
+
+Otherwise run it in the terminal from the project's folder. Use `bumpwise` when the command is installed
+(`bumpwise version` answers), or run it through npm, pinned to a version:
 
 ```
 npx -y @gilware/bumpwise@1.1.8 upgrade GROUP:ARTIFACT:VERSION
@@ -27,11 +31,12 @@ point the user to https://gilware.com/bumpwise/cli/ and stop.
 
 1. Build the project the way it is usually built, before changing the version. Bumpwise reads the compiled classes,
    and the version the project uses now from `pom.xml`, `build.gradle(.kts)` or `gradle/libs.versions.toml`.
-2. Run `bumpwise upgrade GROUP:ARTIFACT:VERSION`. Leave out `:VERSION` for the latest release. In a multi-module
-   build, add `--project` with the module's folder. Add `--from` when Bumpwise can't read the current version.
+2. Check the upgrade: the tool, or `bumpwise upgrade GROUP:ARTIFACT:VERSION` (leave out `:VERSION` for the latest
+   release; add `--project` with the module's folder in a multi-module build, and `--from` when Bumpwise can't read
+   the current version).
 3. Tell the user the verdict and the places it lists. Each place names the method, field or class that changed and,
-   for a moved class, where it went. The exit code is 0 when the upgrade is safe for this project, 1 when it breaks
-   something, 2 when Bumpwise can't tell.
+   for a moved class, where it went. In the terminal, the exit code is 0 when the upgrade is safe for this project,
+   1 when it breaks something, 2 when Bumpwise can't tell.
 
 ## Acting on the result
 
@@ -46,7 +51,7 @@ point the user to https://gilware.com/bumpwise/cli/ and stop.
   `org.springframework.boot:spring-boot-dependencies`): pass the BOM itself. The answer starts with a line about the
   BOM, then gives one result per library it moves. A library marked "cannot tell" needs a check of its own.
 - **Several dependencies changed** (a Dependabot or Renovate update): `bumpwise upgrade --changed-since origin/main`
-  checks every version the branch changed.
+  in the terminal checks every version the branch changed.
 
 Bumpwise doesn't see uses through reflection or code that isn't compiled, and it checks the dependency itself, not
 the other dependencies its new version brings in.
