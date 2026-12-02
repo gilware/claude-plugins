@@ -1,0 +1,14 @@
+{
+  "name": "bumpwise",
+  "description": "Checks whether a change to a Java or Kotlin library breaks the API of its last published release, and what a dependency upgrade breaks in your code. Free.",
+  "version": "1.1.8",
+  "author": {
+    "name": "Gilware",
+    "url": "https://gilware.com",
+    "email": "hello@gilware.com"
+  },
+  "homepage": "https://gilware.com/bumpwise/cli/",
+  "repository": "https://github.com/gilware/claude-plugins",
+  "license": "MIT",
+  "keywords": ["java", "kotlin", "android", "api-compatibility", "semver", "breaking-changes", "maven", "gradle", "dependency-upgrade"]
+}
