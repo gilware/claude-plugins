@@ -42,11 +42,19 @@ or type `/bumpwise:api-check` or `/bumpwise:dependency-upgrade`.
 
 Documentation: https://gilware.com/bumpwise/cli/
 
+## What it connects to
+
+Bumpwise runs on your computer. Your code and your project's files stay there. It connects to:
+
+- gilware.com, to download the command line: once, then again when the plugin needs a newer version. The site
+  counts downloads per file, day and kind of client (such as "plugin"). It stores no IP address and no identifier.
+- Maven repositories, to download the published versions of the libraries it compares: Maven Central and Google's
+  Maven repository by default, or the repositories you give it. Downloaded versions are cached on your computer.
+
 ## License
 
 The plugin files are under the MIT license. The Bumpwise command line that the plugin downloads is free for any use
-under its own terms: https://gilware.com/legal/cli-license/. Bumpwise runs on your computer and sends nothing to
-Gilware.
+under its own terms: https://gilware.com/legal/cli-license/.
 
 ## In your IDE
 
