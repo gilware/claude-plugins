@@ -28,8 +28,8 @@ import java.util.jar.JarFile;
 
 public class Bumpwise {
 
-    static final String VERSION = "1.1.7";
-    static final String SHA256 = "b75ec954ddb381f852b43cf48e439d9e0393c8fea191d0c0fef72528ce369f90";
+    static final String VERSION = "1.1.8";
+    static final String SHA256 = "d8c7e02e64eacf7640c161c226db062b48afe456634cde379dfa52b2decfd9d8";
     static final String URL = "https://gilware.com/bumpwise/cli/bumpwise-" + VERSION + ".jar";
 
     public static void main(String[] args) throws Exception {

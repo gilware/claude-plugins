@@ -19,7 +19,7 @@ Otherwise run it in the terminal from the library's folder. Use `bumpwise` when 
 (`bumpwise version` answers), or run it through npm, pinned to a version:
 
 ```
-npx -y @gilware/bumpwise@1.1.8 check
+npx -y @gilware/bumpwise@1.1.9 check
 ```
 
 Both need Java 17 or later. The npm package downloads the Bumpwise command line from gilware.com once and checks its
