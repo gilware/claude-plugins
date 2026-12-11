@@ -12,24 +12,19 @@ project has.
 
 ## Running Bumpwise
 
-When the `bumpwise` MCP server's `check_dependency_upgrade` tool is available, use it: pass `dependency`
-(`GROUP:ARTIFACT`), `to` (the new version; leave it out for the latest release) and, in a multi-module build,
-`project` for the module.
+Use the Bumpwise MCP server's `check_dependency_upgrade` tool: pass `dependency` (`GROUP:ARTIFACT`), `to` (the new
+version; leave it out for the latest release) and, in a multi-module build, `project` for the module.
 
-Otherwise run the `bumpwise` command in the terminal from the project's folder, if `bumpwise version` answers. It
-needs Java 17 or later. If the command isn't there, tell the user that Bumpwise isn't set up on this computer and that
-the Bumpwise website explains how to set it up, then stop.
+If the tool isn't available, tell the user that this skill needs the Bumpwise MCP server and that the Bumpwise website
+has the details, then stop.
 
 ## How
 
 1. Build the project the way it is usually built, before changing the version. Bumpwise reads the compiled classes,
-   and the version the project uses now from `pom.xml`, `build.gradle(.kts)` or `gradle/libs.versions.toml`.
-2. Check the upgrade: the tool, or `bumpwise upgrade GROUP:ARTIFACT:VERSION` (leave out `:VERSION` for the latest
-   release; add `--project` with the module's folder in a multi-module build, and `--from` when Bumpwise can't read
-   the current version).
+   and the version the project uses now from its build files.
+2. Check the upgrade with the tool.
 3. Tell the user the verdict and the places it lists. Each place names the method, field or class that changed and,
-   for a moved class, where it went. In the terminal, the exit code is 0 when the upgrade is safe for this project,
-   1 when it breaks something, 2 when Bumpwise can't tell.
+   for a moved class, where it went.
 
 ## Acting on the result
 
@@ -43,8 +38,7 @@ the Bumpwise website explains how to set it up, then stop.
 - **A BOM** (`androidx.compose:compose-bom`, `com.google.firebase:firebase-bom`,
   `org.springframework.boot:spring-boot-dependencies`): pass the BOM itself. The answer starts with a line about the
   BOM, then gives one result per library it moves. A library marked "cannot tell" needs a check of its own.
-- **Several dependencies changed** (a Dependabot or Renovate update): `bumpwise upgrade --changed-since origin/main`
-  in the terminal checks every version the branch changed.
+- **Several dependencies changed** (a Dependabot or Renovate update): check each changed dependency with the tool.
 
 Bumpwise doesn't see uses through reflection or code that isn't compiled, and it checks the dependency itself, not
 the other dependencies its new version brings in.

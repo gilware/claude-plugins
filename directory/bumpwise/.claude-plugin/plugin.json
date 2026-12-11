@@ -1,16 +1,13 @@
 {
   "name": "bumpwise",
   "description": "Before you upgrade a Java, Kotlin or Android dependency, shows what the new version breaks in your code, including a higher minSdk or compileSdk. Also checks a library's changes against its last published release. Free.",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "author": {
     "name": "Gilware",
     "url": "https://gilware.com"
   },
   "homepage": "https://gilware.com/bumpwise/cli/",
-  "supportUrl": "https://github.com/gilware/claude-plugins/issues",
   "privacyPolicyUrl": "https://gilware.com/legal/privacy/",
-  "termsOfServiceUrl": "https://gilware.com/legal/cli-license/",
-  "repository": "https://github.com/gilware/claude-plugins",
   "license": "MIT",
   "keywords": [
     "java",

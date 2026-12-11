@@ -11,14 +11,12 @@ compatible alternative is.
 
 ## Running Bumpwise
 
-When the `bumpwise` MCP server's `check_api_compatibility` tool is available, use it. All its arguments are
-optional: `project` for a module folder in a multi-module build, `exclude` for packages that aren't public API (for
-example `com.acme.internal`), and `includeChangelog: true` when preparing a release.
+Use the Bumpwise MCP server's `check_api_compatibility` tool. All its arguments are optional: `project` for a module
+folder in a multi-module build, `exclude` for packages that aren't public API (for example `com.acme.internal`), and
+`includeChangelog: true` when preparing a release.
 
-Otherwise run the `bumpwise` command in the terminal from the library's folder, if `bumpwise version` answers. It
-needs Java 17 or later, and its options are `--project`, `--exclude` and `--changelog`. If the command isn't there,
-tell the user that Bumpwise isn't set up on this computer and that the Bumpwise website explains how to set it up,
-then stop.
+If the tool isn't available, tell the user that this skill needs the Bumpwise MCP server and that the Bumpwise website
+has the details, then stop.
 
 ## When
 
@@ -33,10 +31,8 @@ then stop.
 
 1. Build the library the way the project is usually built (its README, CI file or wrapper). Compiling
    is enough; tests aren't needed. Bumpwise reads compiled classes, so build again after each edit.
-2. Check it: the tool, or `bumpwise check`.
-3. Tell the user the verdict, the required bump and the next version in a few lines. In the terminal, the exit code
-   is 0 when the change is compatible (or the declared version allows it), 1 for breaking changes the declared
-   version doesn't allow, 2 when Bumpwise couldn't check.
+2. Check it with the tool.
+3. Tell the user the verdict, the required bump and the next version in a few lines.
 
 ## Acting on the result
 
