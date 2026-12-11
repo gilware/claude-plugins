@@ -15,8 +15,8 @@ project first.
 
 ## What you need
 
-The Bumpwise MCP server. The skills use its tools; when they aren't available, Claude tells you and points you to the
-Bumpwise website.
+The Bumpwise plugin in the Gilware marketplace. The skills use its tools; when they aren't available, Claude tells you
+so.
 
 ## What it connects to
 

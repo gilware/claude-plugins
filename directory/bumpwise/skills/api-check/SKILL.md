@@ -11,12 +11,12 @@ compatible alternative is.
 
 ## Running Bumpwise
 
-Use the Bumpwise MCP server's `check_api_compatibility` tool. All its arguments are optional: `project` for a module
+Use the `check_api_compatibility` tool of the Bumpwise plugin in the Gilware marketplace. All its arguments are optional: `project` for a module
 folder in a multi-module build, `exclude` for packages that aren't public API (for example `com.acme.internal`), and
 `includeChangelog: true` when preparing a release.
 
-If the tool isn't available, tell the user that this skill needs the Bumpwise MCP server and that the Bumpwise website
-has the details, then stop.
+If the tool isn't available, tell the user that this skill uses the tools of the Bumpwise plugin in the Gilware
+marketplace, then stop.
 
 ## When
 

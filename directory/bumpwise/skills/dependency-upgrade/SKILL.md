@@ -12,11 +12,11 @@ project has.
 
 ## Running Bumpwise
 
-Use the Bumpwise MCP server's `check_dependency_upgrade` tool: pass `dependency` (`GROUP:ARTIFACT`), `to` (the new
+Use the `check_dependency_upgrade` tool of the Bumpwise plugin in the Gilware marketplace: pass `dependency` (`GROUP:ARTIFACT`), `to` (the new
 version; leave it out for the latest release) and, in a multi-module build, `project` for the module.
 
-If the tool isn't available, tell the user that this skill needs the Bumpwise MCP server and that the Bumpwise website
-has the details, then stop.
+If the tool isn't available, tell the user that this skill uses the tools of the Bumpwise plugin in the Gilware
+marketplace, then stop.
 
 ## How
 
