@@ -16,7 +16,7 @@ project first.
 ## What you need
 
 Java 17 or later. Claude runs Bumpwise in the terminal: the `bumpwise` command if you installed it
-(https://gilware.com/bumpwise/cli/), otherwise `npx -y @gilware/bumpwise@1.1.9`, which also needs Node.js.
+(https://gilware.com/bumpwise/cli/), otherwise `npx -y @gilware/bumpwise@1.2.0`, which also needs Node.js.
 
 ## What it connects to
 
