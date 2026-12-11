@@ -15,17 +15,10 @@ When the `bumpwise` MCP server's `check_api_compatibility` tool is available, us
 optional: `project` for a module folder in a multi-module build, `exclude` for packages that aren't public API (for
 example `com.acme.internal`), and `includeChangelog: true` when preparing a release.
 
-Otherwise run it in the terminal from the library's folder. Use `bumpwise` when the command is installed
-(`bumpwise version` answers), or run it through npm, pinned to a version:
-
-```
-npx -y @gilware/bumpwise@1.2.0 check
-```
-
-Both need Java 17 or later. The npm package downloads the Bumpwise command line from gilware.com once and checks its
-SHA-256. Tell the user before the first run, since it downloads a file. If neither Java nor Node.js is installed,
-point the user to https://gilware.com/bumpwise/cli/ and stop. In the terminal the options are `--project`,
-`--exclude` and `--changelog`.
+Otherwise run the `bumpwise` command in the terminal from the library's folder, if `bumpwise version` answers. It
+needs Java 17 or later, and its options are `--project`, `--exclude` and `--changelog`. If the command isn't there,
+tell the user that Bumpwise isn't set up on this computer and that the Bumpwise website explains how to set it up,
+then stop.
 
 ## When
 
@@ -38,7 +31,7 @@ point the user to https://gilware.com/bumpwise/cli/ and stop. In the terminal th
 
 ## How
 
-1. Build the library the way the project is usually built (its README, `CLAUDE.md`, CI file or wrapper). Compiling
+1. Build the library the way the project is usually built (its README, CI file or wrapper). Compiling
    is enough; tests aren't needed. Bumpwise reads compiled classes, so build again after each edit.
 2. Check it: the tool, or `bumpwise check`.
 3. Tell the user the verdict, the required bump and the next version in a few lines. In the terminal, the exit code
@@ -53,7 +46,7 @@ point the user to https://gilware.com/bumpwise/cli/ and stop. In the terminal th
 - **Breaking on purpose:** say that the release needs a new major version, and list what users must change.
 - **Declared version too low:** say which version the project should have. Change the version in the build file
   only when the user asks.
-- **Packages reported that are internal:** suggest `exclude`, or an `exclude` list in `.bumpwise.yml` so the whole
-  team gets the same result.
+- **Packages reported that are internal:** suggest `exclude`, or a shared `exclude` list in the project's Bumpwise
+  configuration so the whole team gets the same result.
 
 Never commit, tag or publish on your own because the check passed.

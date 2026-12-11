@@ -1,6 +1,6 @@
 # Bumpwise for Claude
 
-Two skills that let Claude check Java and Kotlin code with [Bumpwise](https://gilware.com/bumpwise/cli/):
+Two skills that let Claude check Java and Kotlin code with Bumpwise:
 
 - **dependency-upgrade:** before changing a dependency's version, what the new version breaks in your project: each
   place (file:line) that stops compiling or fails at run time. For Android libraries, also when the new version needs
@@ -15,22 +15,18 @@ project first.
 
 ## What you need
 
-Java 17 or later. Claude runs Bumpwise in the terminal: the `bumpwise` command if you installed it
-(https://gilware.com/bumpwise/cli/), otherwise `npx -y @gilware/bumpwise@1.2.0`, which also needs Node.js.
+Java 17 or later and the Bumpwise command line on your computer. Claude uses the Bumpwise MCP server's tools when
+they are available, and otherwise runs the `bumpwise` command. If neither is there, Claude tells you and points you
+to the Bumpwise website.
 
 ## What it connects to
 
-Bumpwise runs on your computer. Your code and your project's files stay there. It connects to:
-
-- npm and gilware.com, when Claude runs it through `npx`: npm for the small launcher package, gilware.com for the
-  Bumpwise command line, downloaded once per version and checked against its SHA-256. The site counts downloads per
-  file, day and kind of client. It stores no IP address and no identifier.
-- Maven repositories, to download the published versions of the libraries it compares: Maven Central and Google's
-  Maven repository by default, or the repositories you give it. Downloaded versions are cached on your computer.
+Bumpwise runs on your computer. Your code and your project's files stay there. It connects to Maven repositories to
+fetch the published versions of the libraries it compares: Maven Central and Google's Maven repository by default, or
+the repositories you give it. It keeps those versions on your computer, so it fetches each one only once.
 
 ## License
 
-The plugin files are under the MIT license. The Bumpwise command line is free for any use under its own terms:
-https://gilware.com/legal/cli-license/.
+The plugin files are under the MIT license. The Bumpwise command line is free for any use under its own terms.
 
-Bumpwise is also a plugin for IntelliJ IDEA and Android Studio: https://gilware.com/bumpwise/ide/
+Bumpwise is also a plugin for IntelliJ IDEA and Android Studio.

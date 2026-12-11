@@ -16,16 +16,9 @@ When the `bumpwise` MCP server's `check_dependency_upgrade` tool is available, u
 (`GROUP:ARTIFACT`), `to` (the new version; leave it out for the latest release) and, in a multi-module build,
 `project` for the module.
 
-Otherwise run it in the terminal from the project's folder. Use `bumpwise` when the command is installed
-(`bumpwise version` answers), or run it through npm, pinned to a version:
-
-```
-npx -y @gilware/bumpwise@1.2.0 upgrade GROUP:ARTIFACT:VERSION
-```
-
-Both need Java 17 or later. The npm package downloads the Bumpwise command line from gilware.com once and checks its
-SHA-256. Tell the user before the first run, since it downloads a file. If neither Java nor Node.js is installed,
-point the user to https://gilware.com/bumpwise/cli/ and stop.
+Otherwise run the `bumpwise` command in the terminal from the project's folder, if `bumpwise version` answers. It
+needs Java 17 or later. If the command isn't there, tell the user that Bumpwise isn't set up on this computer and that
+the Bumpwise website explains how to set it up, then stop.
 
 ## How
 
